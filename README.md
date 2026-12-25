@@ -2,18 +2,18 @@
 
 Analysis of the 2024 Bahrain Grand Prix covering race results, tyre performance, pit stop strategy and driver pace.
 
-**Interactive dashboards:** [View on Tableau Public](PASTE_YOUR_TABLEAU_LINK)
+**Interactive dashboards:** [View on Tableau Public](https://public.tableau.com/views/F1BahrainGP2024RaceAnalysis/RaceOverview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ## Dashboards
 
 ### Race Overview
-![Race Overview](images/race_overview.png)
+https://public.tableau.com/app/profile/rasika.gotkhindi/viz/F1BahrainGP2024RaceAnalysis/RaceOverview
 
 ### Tyres and Strategy
-![Tyres and Strategy](images/tyre_strategy.png)
+https://public.tableau.com/app/profile/rasika.gotkhindi/viz/F1BahrainGP2024RaceAnalysis/RaceOverview
 
 ### Driver Performance
-![Driver Performance](images/driver_performance.png)
+https://public.tableau.com/app/profile/rasika.gotkhindi/viz/F1BahrainGP2024RaceAnalysis/RaceOverview
 
 ## Questions Explored
 - Which drivers gained or lost the most positions?
